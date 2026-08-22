@@ -1,0 +1,16 @@
+# CMake and compiler output
+/build*/
+/compile_commands.json
+*.o
+*.a
+*.so
+*.dylib
+
+# Simulation artefacts
+*.vcd
+*.wlf
+*.fst
+
+# Local tooling
+.DS_Store
+.vscode/
